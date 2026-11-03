@@ -1,5 +1,5 @@
 ---
-website: "UC 360 - Universidade Coimbra"          # Entre as aspas escreve o nome do website
+website: "UC 360 - Universidade Coimbra - SGSIIC - Submissão de Pedidos"          # Entre as aspas escreve o nome do website
 date: "19/10/2026"                    # Entre as aspas escreve a data de criação do 1º relatório. Os restantes estão no histórico
 uri: "https://uc360.uc.pt/forms/sgsiic "   # Entre as aspas escreve o domínio do website
 a11y_statement: "https://uc360.uc.pt/forms/acessibilidade" # Entre as aspas escreve o URL da Declaração de Acessibilidade do website
