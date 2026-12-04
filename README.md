@@ -6,8 +6,8 @@ a11y_statement: "https://uc360.uc.pt/forms/acessibilidade" # Entre as aspas escr
 a11y_statement_date: "31/08/2026" # Data da declaração de acessibilidade
 owner: "Universidade Coimbra"         # Entre as aspas escrever o nome do owner do website
 seal: "Ouro"                          # Entre as aspas escreve Bronze, Prata ou Ouro
-validity: "dd/mm/aaaa a dd/mm/aaaa" # Entre as aspas escreve data de início e data de fim no formato 31/12/1999 a 31/12/2000
-status: "A aguardar correções da entidade" # Entre as aspas escreve uma das seguintes opções: "Auditoria a decorrer", "A aguardar correções da entidade", "Concluído" 
+validity: "04/12/2026 a 04/12/2027" # Entre as aspas escreve data de início e data de fim no formato 31/12/1999 a 31/12/2000
+status: "Concluído" # Entre as aspas escreve uma das seguintes opções: "Auditoria a decorrer", "A aguardar correções da entidade", "Concluído" 
 ---
 
 # Relatório de auditoria
@@ -29,7 +29,8 @@ Consulte aqui a última atualização: [Relatório {{ page.website }}](report.ht
 
 <details>
   <summary>Histórico de atualizações</summary>
-  <ul aria-label="lista de relatórios já efetuados">
+  <ul aria-label="lista de relatórios já efetuados">    
+    <li><a href="04122026_report.html">(04/12/2026). Relatório {{ page.website }}</a></li>
     <li><a href="04112026_report.html">(04/11/2026). Relatório {{ page.website }}</a></li>
   </ul>
 </details>
